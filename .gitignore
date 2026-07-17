@@ -1,0 +1,10 @@
+engine/node_modules/
+engine/out/
+*.mp4
+*.wav
+*.mp3
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*

@@ -1,0 +1,12 @@
+AlphaTrades Video Engine — Sample
+Copyright (c) 2026 Nirvik Patel
+
+Original code in this sample package is provided under the MIT License. See
+LICENSE.
+
+This project depends on Remotion. Remotion is not covered by this project's MIT
+License and is governed by the separate Remotion License:
+https://github.com/remotion-dev/remotion/blob/main/LICENSE.md
+
+Review Remotion's current licensing terms for your use case, especially before
+commercial use. Other npm dependencies retain their respective licenses.
